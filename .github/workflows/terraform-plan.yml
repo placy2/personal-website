@@ -41,7 +41,7 @@ permissions:
 
 env:
   NODE_VERSION: "26"
-  TERRAFORM_VERSION: "1.17.2"
+  TERRAFORM_VERSION: "1.17.3"
 
 jobs:
   terraform-plan:
